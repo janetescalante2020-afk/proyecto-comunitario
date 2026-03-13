@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRUEBA PC</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+/* ÁREAS */
+.header {
+  grid-area: header;
+  background: #f626ebf0;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.menu {
+  grid-area: menu;
+  background: #f836e185;
+  padding: 20px;
+}
+
+.content {
+  grid-area: content;
+  background: #ff95d872;
+  padding: 20px;
+}
+
+.footer {
+  grid-area: footer;
+  background: #53004874;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+}
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+.menu a:hover {
+  color: #fb00de;
+}
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <header class="header">
+    <h1>"PROYECTO COMUNITARIO"</h1>
+  </header>
+  <nav class="menu">
+    <ul>
+      <li><a href="diabetes.html">DIABETES</a></li>
+      <li><a href="#">PRESIÓN ARTERIAL</a></li>
+      <li><a href="#">HÁBITOS CORRECTOS</a></li>
+      <li><a href="#">PSEUDO ALIMENTOS</a></li>
+      <li><a href="#">ALIMENTOS SALUDABLES</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h2>ENFERMEDADES CRONICO DEGENERATIVAS Y VIDA SALUDABLE</h2>
+    <p>NO PUES ESTA MUY FEO PADECER ESAS ENFERMEDADES Y HAY QUE CUIDARSE, NO SE QUE MÁS ESCRIBIR, ES UN EJEMPLO NADA MÁS.</p>
+  </main>
+
+  <footer class="footer">
+    <p>© Enfermedades</p>
+  </footer>
+</div>
+</body>
+</html>
